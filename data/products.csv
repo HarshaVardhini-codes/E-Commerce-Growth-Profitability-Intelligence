@@ -1,0 +1,21 @@
+product_idINTEGER,nameVARCHAR,categoryVARCHAR,"priceDECIMAL(8,2)","costDECIMAL(8,2)",units_in_stockINTEGER,
+1,1,Stoneware Mug,Kitchen,14,5.2,120
+2,2,Cast Iron Skillet,Kitchen,42.5,18,35
+3,3,Bamboo Cutting Board,Kitchen,24.99,9.1,64
+4,4,French Press,Kitchen,32,12.75,0
+5,5,Linen Napkins (Set of 4),Kitchen,19.5,6.4,88
+6,6,Waffle Bath Towel,Bath,28,10.5,140
+7,7,Cedar Bath Mat,Bath,36,14.2,22
+8,8,Glass Soap Dispenser,Bath,12.75,4.1,75
+9,9,Cotton Duvet Cover,Bedroom,89,38,18
+10,10,Wool Throw Blanket,Bedroom,74.5,31,9
+11,11,Linen Pillowcases (Pair),Bedroom,40,15.6,0
+12,12,Brass Table Lamp,Decor,129,58,12
+13,13,Ceramic Vase,Decor,45,16.8,40
+14,14,Woven Wall Hanging,Decor,64,25.5,7
+15,15,Scented Candle,Decor,18,5.9,210
+16,16,Herb Planter Box,Garden,34,13.3,26
+17,17,Watering Can,Garden,27.5,11,0
+18,18,Pruning Shears,Garden,20,8.75,53
+19,19,Outdoor String Lights,Garden,48,19.4,31
+20,20,Teak Serving Tray,Kitchen,55,23,15
