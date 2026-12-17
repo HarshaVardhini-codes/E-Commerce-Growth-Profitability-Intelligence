@@ -61,7 +61,7 @@ Currency has not yet been verified.
 
 | Category | Units Sold | Revenue | Estimated Gross Profit |
 |---|---:|---:|---:|
-| Decor | 21 | 681.00 | 420.20 |
+| Decor | 21 | 681.00 | 420.20 
 | Kitchen | 28 | 655.96 | 402.06 |
 | Bedroom | 6 | 456.00 | 264.40 |
 | Garden | 10 | 340.00 | 202.35 |
@@ -79,3 +79,52 @@ Currency has not yet been verified.
 Prioritize understanding what drives Decor's profitability. Investigate Kitchen's high sales volume and explore whether its profitability can be improved. Evaluate Bath products for pricing, cost, and customer-demand opportunities.
 
 All results are based on delivered orders and estimated gross profit, not net profit.
+
+
+# Product Performance Analysis
+
+## Objective
+Analyse product-level and category-level sales performance to identify revenue contributors, sales volume leaders, and products with no recorded sales.
+
+## Key Findings
+
+### 1. Product Revenue
+- Brass Table Lamp generated the highest revenue at 387.00.
+- Cotton Duvet Cover ranked second at 356.00.
+- Glass Soap Dispenser generated the lowest revenue among products with sales at 38.25.
+
+### 2. Category Performance
+- Decor generated the highest revenue at 1,026.00.
+- Kitchen recorded the highest sales volume at 35 units.
+- Bath generated the lowest category revenue at 398.25.
+
+### 3. Products With No Recorded Sales
+Two products had no matching records in the order items table:
+- Woven Wall Hanging
+- Watering Can
+
+These products may need further investigation into pricing, visibility, availability, and customer demand.
+
+### 4. Average Revenue Per Unit
+- Brass Table Lamp had the highest average revenue per unit at 129.00.
+- Glass Soap Dispenser had the lowest at 12.75.
+- High revenue per unit does not necessarily mean high total revenue.
+
+### 5. Top Products by Units Sold
+- Scented Candle: 18 units.
+- Stoneware Mug: 17 units.
+- Waffle Bath Towel: 9 units.
+- Ceramic Vase: 7 units.
+- Bamboo Cutting Board: 5 units.
+
+## Business Recommendations
+
+1. Investigate why Woven Wall Hanging and Watering Can have no recorded sales.
+2. Study the factors contributing to Decor's high revenue.
+3. Review the pricing and sales strategy for products with high sales volume but lower revenue per unit.
+4. Monitor product-level and category-level performance regularly.
+5. Avoid treating revenue per unit as profit; product cost data is needed for profitability analysis.
+
+## Conclusion
+
+The analysis highlights differences between product revenue, sales volume, and category performance. These metrics provide a more complete understanding of product performance and can support informed business decisions.
